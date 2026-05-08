@@ -1,0 +1,14 @@
+.content {
+    position: absolute;
+    top: 10vw;
+    left: 35vw;
+}
+.contenuRendu{
+    position: absolute;
+    top: 15vw;
+        
+}
+.dropbtn{
+    background-color: darkgoldenrod;
+    width: 20vw;
+}
